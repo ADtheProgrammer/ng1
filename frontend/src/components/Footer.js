@@ -40,9 +40,9 @@ export default function Footer() {
               aria-label="NextGen Energy Labs — home"
             >
               <img
-                src="/logo-complete-transparent.svg"
+                src="./logo-complete-transparent.svg"
                 alt="NextGen Energy Labs"
-                className="h-24 w-auto object-contain"
+                className="h-32 w-auto object-contain"
                 width="1120"
                 height="200"
               />

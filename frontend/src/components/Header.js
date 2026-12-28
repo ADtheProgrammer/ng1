@@ -69,14 +69,14 @@ export default function Header() {
           aria-label="NextGen Energy Labs — home"
         >
           <img
-            src="/logo-symbol-transparent.svg"
+            src="./logo-symbol-transparent.svg"
             alt=""
             className="h-12 w-auto"
             width="312"
             height="344"
           />
           <img
-            src="/logo-text-transparent.svg"
+            src="./logo-text-transparent.svg"
             alt="NextGen Energy Labs"
             className="h-9 w-auto"
             width="554"
