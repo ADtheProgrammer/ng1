@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://nextgen-solar-1--92zufm9n.preview.emergentagent.com/sitemap.xml

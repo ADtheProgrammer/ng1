@@ -1,0 +1,293 @@
+{
+  "project_name": "NextGen Energy Labs — Website Redesign",
+  "app_type": "marketing_site",
+  "brand_identity": {
+    "company_name": "NextGen Energy Labs",
+    "tagline": "Power What's Next.",
+    "positioning": "High-performance commercial & industrial clean-energy engineering studio and EPC provider. Built for enterprises, manufacturing plants, corporate headquarters, and visionary property owners.",
+    "tone_and_manner": "Architectural, rigorous, forward-thinking, calm authority, surgical precision. Refrains from standard green gradient solar clichés and AI-template tropes. Feels like a world-class European or Swiss clean-tech laboratory.",
+    "target_audience": {
+      "primary": "Commercial business parks, corporate offices, industrial manufacturing facilities, warehouses, logistics hubs",
+      "secondary": "High-end residential homeowners seeking architectural-grade rooftop solar"
+    },
+    "strict_constraints": {
+      "no_fabricated_statistics": true,
+      "no_fake_testimonials": true,
+      "no_countdown_timers": true,
+      "no_invented_figures": true,
+      "no_generic_green_gradients": true,
+      "no_inter_for_headings": true,
+      "social_channels_allowed": ["WhatsApp", "Instagram", "Facebook"],
+      "social_channels_forbidden": ["Twitter", "X", "LinkedIn", "TikTok", "YouTube"],
+      "official_contact": {
+        "phone": "+91 8104265287",
+        "email": "nextgen.epost@gmail.com",
+        "address_status": "No physical address provided yet — do not invent street address"
+      }
+    }
+  },
+  "color_system": {
+    "theme": "Light Architectural Studio with Precision Deep Navy Technical Anchors",
+    "official_logo_palette": {
+      "background_primary": "#FFFFFF",
+      "background_subtle": "#FAFBFB",
+      "background_elevated": "#F1F5F9",
+      "background_dark_accent": "#0A192F",
+      "wordmark_primary": "#1263A3",
+      "wordmark_secondary": "#4AA3D8",
+      "icon_dark_shading": "#0E5A9B",
+      "icon_mid_tone": "#2A82C4",
+      "icon_highlight": "#88D0F8"
+    },
+    "semantic_palette": {
+      "text_primary": "#0F172A",
+      "text_secondary": "#334155",
+      "text_muted": "#64748B",
+      "border_subtle": "#E2E8F0",
+      "border_structural": "#CBD5E1",
+      "border_accent": "#88D0F8",
+      "brand_cta": "#1263A3",
+      "brand_cta_hover": "#0E5A9B",
+      "brand_cta_text": "#FFFFFF",
+      "secondary_cta": "#FAFBFB",
+      "secondary_cta_border": "#CBD5E1",
+      "secondary_cta_text": "#0F172A",
+      "badge_bg": "#F0F9FF",
+      "badge_text": "#0E5A9B",
+      "badge_border": "#BAE6FD",
+      "status_green": "#0D9488",
+      "status_amber": "#D97706",
+      "contrast_dark_surface": "#07172C",
+      "contrast_dark_surface_card": "#0D223F",
+      "contrast_dark_text": "#F8FAFC",
+      "contrast_dark_muted": "#94A3B8"
+    },
+    "forbidden_colors": [
+      "#7351B7",
+      "#1B93A4",
+      "neon green gradients",
+      "full-screen glossy green gradients"
+    ]
+  },
+  "typography": {
+    "headline_font": "Cabinet Grotesk or Clash Display or Syne (fallback: 'Plus Jakarta Sans', -apple-system, sans-serif, font-bold or font-black with tracking-tight)",
+    "subheading_font": "Plus Jakarta Sans or Outfit or Manrope",
+    "body_font": "Plus Jakarta Sans or DM Sans, system-ui, sans-serif",
+    "technical_mono_font": "JetBrains Mono, 'SF Mono', monospace",
+    "hierarchy": {
+      "hero_h1": "text-4xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight leading-[1.08]",
+      "section_h2": "text-2xl sm:text-3xl lg:text-4xl font-bold tracking-tight leading-snug",
+      "subsection_h3": "text-xl sm:text-2xl font-semibold tracking-tight",
+      "card_h4": "text-lg sm:text-xl font-semibold",
+      "body_lead": "text-lg sm:text-xl text-slate-600 font-normal leading-relaxed",
+      "body": "text-base text-slate-700 leading-relaxed",
+      "body_small": "text-sm text-slate-500 leading-normal",
+      "eyebrow_overline": "text-xs font-mono uppercase tracking-[0.2em] font-semibold text-[#1263A3]"
+    },
+    "anti_default_rule": "NEVER use Inter or Roboto for H1/H2 headings. Keep headings tight with letter-spacing tracking-tight and intentional line-height."
+  },
+  "visual_enhancers": {
+    "canvas_solar_grid": "An interactive HTML5 canvas hero background rendering subtle blueprint-style photovoltaic cell lines with low opacity (0.07-0.12) that gently reacts to cursor movement.",
+    "technical_callouts": "Surgical coordinate crosshairs, 'SYS_ID: C-2048', 'LOAD: 3-PHASE AC', 'EFFICIENCY: TIER-1 BIFACIAL', and engineering grid borders.",
+    "spotlight_frames": "Images framed inside crisp architectural 1px borders (#E2E8F0 or #CBD5E1) with corner technical markers ('+') and high-contrast captions.",
+    "editorial_ribbon": "Slow drifting marquee (react-fast-marquee) with text 'COMMERCIAL SOLAR EPC • INDUSTRIAL ROOFTOP MICROGRIDS • MW-SCALE ENERGY LABS • TIER-1 BIFACIAL TECHNOLOGY • ZERO-EXPORT COMPLIANCE • POWER WHAT'S NEXT' using pale sky blue tint background and dark slate typography.",
+    "glass_floating_header": "Floating pill or edge-to-edge header with crystal glassmorphism: backdrop-blur-xl bg-white/85 border-b border-slate-200/80 shadow-[0_4px_20px_-4px_rgba(18,99,163,0.06)]. NEVER transparent without backdrop blur."
+  },
+  "motion_and_interaction": {
+    "smooth_scrolling": "Lenis smooth scroll engine initialized globally on the main layout for momentum and weight.",
+    "hero_signature_moment": "Masked line-by-line reveal of 'Power What's Next.' using Framer Motion (staggered container with overflow-hidden spans translating from y: '100%' to y: '0%').",
+    "scroll_reveals": "Framer Motion viewport triggers (whileInView) with subtle cubic-bezier easing [0.22, 1, 0.36, 1], y-distance 24px, opacity 0 to 1.",
+    "micro_interactions": {
+      "buttons": "Hover translates icon 3px to right, active state scale-98, crisp focus ring with 2px offset.",
+      "cards": "Subtle -translate-y-1 hover lift with border transition from slate-200 to sky-400 and shadow-lg.",
+      "inputs": "Focus state expands border color to #1263A3 with subtle 0 0 0 3px rgba(18,99,163,0.15) ring."
+    }
+  },
+  "page_structure_and_routes": {
+    "homepage_anchors": [
+      {
+        "anchor_id": "home",
+        "title": "Home / Hero",
+        "description": "Masked kinetic reveal of 'Power What's Next.', engineering blueprint canvas, high-load industrial photo showcase, quick inquiry trigger, phone & email CTA."
+      },
+      {
+        "anchor_id": "marquee",
+        "title": "Editorial Marquee",
+        "description": "Slow drift engineering capability ribbon."
+      },
+      {
+        "anchor_id": "about",
+        "title": "About Us",
+        "description": "Engineering Philosophy & Labs capability: Feasibility, Turnkey EPC, Zero-Export & Grid Synchronization, Structural Engineering. Transparent methodology with zero fake statistics."
+      },
+      {
+        "anchor_id": "products-services",
+        "title": "Products & Services",
+        "description": "Greatest visual emphasis on Commercial & Industrial Solar (factories, warehouses, IT parks, cold storages). Secondary section for Architectural Residential Solar. Detailed specification breakdowns."
+      },
+      {
+        "anchor_id": "why-choose-us",
+        "title": "Why Choose Us",
+        "description": "Asymmetric Tetris Bento Grid: 1. Tier-1 Mono-PERC & Bifacial Modules; 2. Strict Heavy Industrial Structural Engineering (wind load up to 180 km/h); 3. Discom & Net-Metering Liaison; 4. Remote Real-Time Generation Telemetry; 5. Guaranteed Performance Ratios."
+      },
+      {
+        "anchor_id": "estimator",
+        "title": "Interactive Solar Feasibility Calculator",
+        "description": "Clean-tech tool for facility owners to input Monthly Electricity Bill or Sanctioned Load (kW) or Rooftop Area (sq. ft.) to receive Estimated System Size, Annual Generation, and CO2 Offset metrics based on standard solar irradiance formulas."
+      },
+      {
+        "anchor_id": "contact",
+        "title": "Contact & Consultation",
+        "description": "High-conversion engineered consultation form: Full Name*, Phone Number* (mandatory), Email, Facility Type (Industrial / Commercial / Residential), Estimated Monthly Bill / Roof Area, Message, and explicit Consent Checkbox. Linked to backend API with Sonner toast feedback. Direct phone, email, and social buttons (WhatsApp, Instagram, Facebook)."
+      }
+    ],
+    "legal_pages": [
+      {
+        "path": "/privacy-policy",
+        "name": "Privacy Policy",
+        "description": "Detailed clean corporate policy explaining data handling for solar consultations, no third-party selling, cookie usage, data security."
+      },
+      {
+        "path": "/terms-and-conditions",
+        "name": "Terms & Conditions",
+        "description": "Terms governing site use, solar feasibility estimations, formal quotes, EPC milestones, warranties, and intellectual property."
+      },
+      {
+        "path": "/refund-and-cancellation",
+        "name": "Refund & Cancellation Policy",
+        "description": "Transparent policy regarding site assessment deposits, engineering design fees, procurement cancellation terms, and refund processing timelines."
+      }
+    ]
+  },
+  "image_urls": [
+    {
+      "category": "hero_and_industrial_showcase",
+      "image_url": "https://images.unsplash.com/photo-1613665813446-82a78c468a1d?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA1NTJ8MHwxfHNlYXJjaHwxfHxpbmR1c3RyaWFsJTIwcm9vZnRvcCUyMHNvbGFyJTIwcGFuZWxzJTIwZmFjdG9yeXxlbnwwfHx8fDE3OTgzMTI3ODN8MA&ixlib=rb-4.1.0&q=85",
+      "description": "Expansive industrial rooftop solar installation at sunset showing scale and precision engineering.",
+      "placement": "Hero background spotlight or Hero secondary visual frame with technical coordinates."
+    },
+    {
+      "category": "commercial_rooftop_installation",
+      "image_url": "https://images.unsplash.com/photo-1617269778723-73a40cf299bd?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA1NTJ8MHwxfHNlYXJjaHwzfHxpbmR1c3RyaWFsJTIwcm9vZnRvcCUyMHNvbGFyJTIwcGFuZWxzJTIwZmFjdG9yeXxlbnwwfHx8fDE3OTgzMTI3ODN8MA&ixlib=rb-4.1.0&q=85",
+      "description": "Symmetrical commercial building rooftop solar array with modern glass architecture background.",
+      "placement": "Commercial Solar Installation featured showcase card in Products and Services."
+    },
+    {
+      "category": "industrial_manufacturing_megawatt",
+      "image_url": "https://images.pexels.com/photos/29923348/pexels-photo-29923348.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "description": "Aerial photograph showcasing large industrial solar plant on manufacturing complex roofs.",
+      "placement": "Industrial Solar Power Plants dominant visual hero in Products & Services."
+    },
+    {
+      "category": "modern_architectural_commercial_solar",
+      "image_url": "https://images.unsplash.com/photo-1786543001631-2f3d7414c841?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA1MTN8MHwxfHNlYXJjaHwxfHxjb21tZXJjaWFsJTIwYnVpbGRpbmclMjBzb2xhciUyMHBhbmVscyUyMG1vZGVybiUyMGFyY2hpdGVjdHVyZXxlbnwwfHx8fDE3OTgzMTI3ODN8MA&ixlib=rb-4.1.0&q=85",
+      "description": "Crisp modern white and black commercial building featuring rooftop clean energy modules.",
+      "placement": "About Us engineering showcase and architectural integration section."
+    },
+    {
+      "category": "industrial_warehouse_aerial",
+      "image_url": "https://images.unsplash.com/photo-1786913508115-51748da1339b?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA1MTN8MHwxfHNlYXJjaHwyfHxjb21tZXJjaWFsJTIwYnVpbGRpbmclMjBzb2xhciUyMHBhbmVscyUyMG1vZGVybiUyMGFyY2hpdGVjdHVyZXxlbnwwfHx8fDE3OTgzMTI3ODN8MA&ixlib=rb-4.1.0&q=85",
+      "description": "High-altitude aerial view of dual industrial warehouse logistics facility with full solar panel coverage.",
+      "placement": "Why Choose Us / Industrial Scale grid item."
+    },
+    {
+      "category": "engineering_and_quality_inspection",
+      "image_url": "https://images.pexels.com/photos/4254159/pexels-photo-4254159.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "description": "Clean-energy engineer and project manager in hardhat examining solar module connection details and quality standards.",
+      "placement": "Turnkey EPC & Engineering Rigor card in About Us / Services section."
+    }
+  ],
+  "components_breakdown": {
+    "header": {
+      "file_path": "/app/frontend/src/components/Header.js",
+      "details": "Sticky/floating glass navbar with NextGen Energy Labs branded logo (incorporating #1263A3 and #4AA3D8 wordmarks and icon), desktop nav links (About, Commercial, Industrial, Residential, Why Us, Calculator, Contact), direct phone CTA (+91 8104265287), Consultation CTA button, and accessible mobile sheet/menu."
+    },
+    "hero": {
+      "file_path": "/app/frontend/src/components/Hero.js",
+      "details": "Kinetic entrance with Framer Motion masked line-by-line reveal of 'Power What's Next.', live interactive solar grid canvas, technical engineering badges, direct consultation booking CTA button, and direct dial trigger."
+    },
+    "editorial_marquee": {
+      "file_path": "/app/frontend/src/components/EditorialMarquee.js",
+      "details": "Slow, hypnotic editorial ribbon powered by react-fast-marquee with spaced clean-tech engineering descriptors."
+    },
+    "about_section": {
+      "file_path": "/app/frontend/src/components/AboutSection.js",
+      "details": "Engineering laboratory capability presentation: structural wind-tunnel testing, bi-facial gain analysis, zero-export protection, discom net-metering navigation. Authentic, zero-fluff storytelling."
+    },
+    "products_services": {
+      "file_path": "/app/frontend/src/components/ProductsServices.js",
+      "details": "Two-tiered showcase: 1. Primary Commercial & Industrial Solar (high-load systems, CAPEX/OPEX models, captive power); 2. Secondary Residential Solar (architectural aesthetic, battery storage readiness)."
+    },
+    "why_choose_us": {
+      "file_path": "/app/frontend/src/components/WhyChooseUs.js",
+      "details": "Asymmetrical Tetris Bento Grid with engineering pillars: Tier-1 Hardware, Structural Load Integrity, Real-time IoT SCADA Telemetry, Regulatory & Grid Approval mastery."
+    },
+    "solar_calculator": {
+      "file_path": "/app/frontend/src/components/SolarCalculator.js",
+      "details": "Interactive feasibility estimator allowing user to toggle between Industrial, Commercial, and Residential profiles and adjust bill/roof-area sliders to view system capacity (kWp), estimated annual generation (kWh), and estimated savings."
+    },
+    "contact_section": {
+      "file_path": "/app/frontend/src/components/ContactSection.js",
+      "details": "Engineering consultation form (Name, Phone, Email, Property/Facility Type, Sanctioned Load, Consent Checkbox) connected to backend /api/enquiries with validation and toast notification. Clickable phone, email, and social buttons for WhatsApp, Instagram, and Facebook only."
+    },
+    "floating_whatsapp": {
+      "file_path": "/app/frontend/src/components/FloatingWhatsApp.js",
+      "details": "Fixed bottom-right WhatsApp button with pulsing status badge, custom prefilled message, and data-testid."
+    },
+    "footer": {
+      "file_path": "/app/frontend/src/components/Footer.js",
+      "details": "Deep navy architectural footer (#0A192F) with company brand mark, tagline, direct contact info (+91 8104265287, nextgen.epost@gmail.com), legal links, social links, and note clarifying commercial EPC operations."
+    },
+    "legal_layout": {
+      "file_path": "/app/frontend/src/pages/LegalPage.js",
+      "details": "Unified clean editorial legal template rendering Privacy Policy, Terms & Conditions, and Refund & Cancellation policies with back-to-home navigation."
+    }
+  },
+  "backend_api_specification": {
+    "endpoints": [
+      {
+        "method": "POST",
+        "path": "/api/enquiry",
+        "payload": {
+          "name": "string (required)",
+          "phone": "string (required)",
+          "email": "string (optional/recommended)",
+          "facility_type": "string ('industrial' | 'commercial' | 'residential')",
+          "estimated_bill_or_load": "string (optional)",
+          "message": "string (optional)",
+          "consent": "boolean (required: true)"
+        },
+        "response": {
+          "status": "success",
+          "message": "Thank you. An engineering consultant from NextGen Energy Labs will review your requirements and reach out within 24 hours.",
+          "enquiry_id": "string"
+        }
+      },
+      {
+        "method": "GET",
+        "path": "/api/health",
+        "response": {
+          "status": "ok",
+          "service": "NextGen Energy Labs API"
+        }
+      }
+    ]
+  },
+  "accessibility_and_testing": {
+    "data_testid_rules": "All interactive elements (buttons, inputs, links, tabs, calculators, dialogs) MUST have explicit data-testid attributes formatted in kebab-case, e.g., 'hero-consultation-btn', 'nav-phone-link', 'enquiry-name-input', 'enquiry-phone-input', 'enquiry-submit-btn', 'floating-whatsapp-btn'.",
+    "color_contrast": "Ensure text against #FFFFFF or #FAFBFB has minimum 4.5:1 ratio (Slate-900 / #0F172A achieves 16:1, #1263A3 achieves 5.8:1 against white).",
+    "motion_accessibility": "Use prefers-reduced-motion queries in Framer Motion to respect user accessibility preferences."
+  },
+  "UNIVERSAL GUIDELINES FOR MAIN AGENT": [
+    "Execute an Awwwards Site-of-the-Day level redesign for NextGen Energy Labs. Commit to an architectural, clean-tech engineering studio aesthetic.",
+    "Strictly follow brand palette: Background #FFFFFF/#FAFBFB, Primary NEXT GEN #1263A3, Secondary ENERGY LABS #4AA3D8, Shading #0E5A9B, Mid-tone #2A82C4, Highlight #88D0F8.",
+    "NEVER use generic green gradient templates or centered AI-slop layouts. Embrace asymmetric bento grids, technical blueprints, and tactile micro-interactions.",
+    "Do NOT fabricate customer reviews, fake star ratings, or countdown timers. Anchor trust in engineering rigor, structural standards, and Tier-1 hardware parameters.",
+    "Strictly use only Instagram, Facebook, and WhatsApp for social channels (no Twitter, X, LinkedIn, or YouTube).",
+    "Ensure the hero has the signature masked on-load reveal for 'Power What's Next.' and subtle mouse-reactive blueprint grid lines.",
+    "Install and initialize Lenis for butter-smooth momentum scrolling.",
+    "Ensure all forms require Name and Phone, include consent checkbox, and call the backend FastAPI endpoint with Sonner toast feedback.",
+    "Provide dedicated separate legal routes for /privacy-policy, /terms-and-conditions, and /refund-and-cancellation with full professional text.",
+    "Every clickable button, link, and input must feature a distinct data-testid attribute."
+  ]
+}
