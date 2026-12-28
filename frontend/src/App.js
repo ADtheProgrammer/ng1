@@ -1,5 +1,5 @@
 import React, { Component, useEffect } from 'react';
-import { BrowserRouter, Route, Routes, useLocation } from 'react-router-dom';
+import { HashRouter, Route, Routes, useLocation } from 'react-router-dom';
 import Lenis from 'lenis';
 import { Toaster } from 'sonner';
 import Header from './components/Header';
@@ -78,7 +78,7 @@ export default function App() {
 
   return (
     <ErrorBoundary>
-      <BrowserRouter>
+      <HashRouter>
         <ScrollManager />
         <Header />
         <Routes>
@@ -92,7 +92,7 @@ export default function App() {
         <FloatingWhatsApp />
         <CookieConsent />
         <Toaster position="bottom-right" richColors closeButton />
-      </BrowserRouter>
+      </HashRouter>
     </ErrorBoundary>
   );
 }
